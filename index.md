@@ -1,6 +1,6 @@
 # Adversarial Example Demo
 
-Supplementary material containing a selection of benign, adversarial, and noisy data employed in our [*paper*](https://www.sciencedirect.com/science/article/pii/S0885230825000944).
+Supplementary material containing a selection of benign, adversarial, and noisy data employed in our [*paper*](https://www.isca-archive.org/spsc_2024/pizzi24_spsc.html).
 
 For each sample, we include the word error rate (WER) as an accuracy metric and the segmental signal-to-noise ratio (SNR<sub>seg</sub>) as a quality noise metric. An SNR<sub>seg</sub> exceeding 0 dB indicates a stronger signal presence compared to noise. These samples are sourced from the [*Librispeech*](https://www.openslr.org/12) corpus dataset.
 
